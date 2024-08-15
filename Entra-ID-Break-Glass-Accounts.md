@@ -10,6 +10,7 @@ Point is, you may have an issue that requires you to get back into Entra ID. Hen
 * **Total accounts**: No more than two (enter your own Sith joke here).
 * **Type of Authentication**: The old thinking around this was to have a very long password (think 32 characters) written and stored in an off-site location. Now, though, I would recommend using something more secure, like a FIDO2 hardware token. I still recommend storing this key off-site in a locked-up drawer or safe.
 * **Conditional Access**: Ensure that every Conditional Access (CA) policy excludes the BGA. This might require automating the creation of CA policies using something like [Microsoft365DSC](https://microsoft365dsc.com/user-guide/get-started/introduction/).
+* **Alerting**: Ensure alerting is set up anytime this account is signed into. You need maximum visibility on this account!
 
 ## Scenarios ##
 * CA policies are extremely powerful and it's possible to lock every user out your tenant with just one. As mentioned above, make sure you exclude your BGA from _every_ CA policy you make. 

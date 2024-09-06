@@ -47,3 +47,5 @@ There's been a lot of confusion around [this announcement](https://azure.microso
 > Yes, go to [this link](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication#request-more-time-to-prepare-for-enforcement) for more details. You must be a Global Administrator to make the request.
 
 Source: [Planning for mandatory multifactor authentication for Azure and other administration portals](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication#request-more-time-to-prepare-for-enforcement)
+
+Special thanks to [Jim DeSantis](https://www.linkedin.com/in/jimdes/) for his insight, help, and support on this FAQ.

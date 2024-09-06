@@ -8,7 +8,7 @@ There's been a lot of confusion around [this announcement](https://azure.microso
 > Users accessing Microsoft 365 services like Outlook, Teams, OneDrive or Enterprise Applications using Single Sign On (SSO) will not be required to use MFA. However, you really, really, REALLY need to protect those identities and get them to register for MFA.
 
 **Is there a Microsoft-managed Conditional Access policy that will magically appear?**
-> * This requirement will NOT be implemented by a new Microsoft managed Conditional Access policy, but against the portal [Application ID](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication#applications) so excluding Entra ID identities from Conditional Access policies will NOT bypass this requirement
+> This requirement will NOT be implemented by a new Microsoft managed Conditional Access policy, but against the portal [Application ID](https://learn.microsoft.com/en-us/entra/identity/authentication/concept-mandatory-multifactor-authentication#applications) so excluding Entra ID identities from Conditional Access policies will NOT bypass this requirement
 
 **Will this break things in my environment?**
 > It depends. If you have legacy "service accounts" (i.e. a username@domain.com name that could, technically, be used to log into something) running PowerShell, scripts, or some other automation, then those things will stop working. Why? Because they'll be prompted for MFA and never be able to answer the prompt.
@@ -31,11 +31,11 @@ There's been a lot of confusion around [this announcement](https://azure.microso
 > Use two different Break Glass Accounts with two different FIDO2 type MFA Authentication Methods and different Conditional Access Policies per Break Glass Account. 
 > * One could be a FIDO2 USB YubiKey
 > * The other can be a Privileged Access Workstation with a Conditional Access Policy restricting access with a different type of FIDO2 key.
-
+>
 > For more details, check out: 
-> *[Microsoft’s documentation](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access) 
-> *[this video by MVP Ru Campbell](https://www.linkedin.com/feed/update/urn:li:activity:7229426595243986944/)
-> *[My Writeup](https://github.com/smonroe63/M365-E5-Security/wiki/Entra-ID-Break-Glass-Accounts)
+> * [Microsoft’s documentation](https://learn.microsoft.com/en-us/entra/identity/role-based-access-control/security-emergency-access) 
+> * [This video by MVP Ru Campbell](https://www.linkedin.com/feed/update/urn:li:activity:7229426595243986944/)
+> * [My Writeup](https://github.com/smonroe63/M365-E5-Security/wiki/Entra-ID-Break-Glass-Accounts)
 
 **Will I need to use MFA every time I use a portal?**
 > It depends on the session rules you have specified now. If you haven't changed the default lifetime of a token, that is what will be honored. For more details, see this link: [MFA Session Lifetime](https://learn.microsoft.com/en-us/entra/identity/authentication/concepts-azure-multi-factor-authentication-prompts-session-lifetime).

@@ -2,4 +2,4 @@ Welcome! This is where I will post random musings/findings related to M365 E5 Se
 
 Here's my [LinkedIn](https://www.linkedin.com/in/sam-monroe/)
 
-Here's my [Twits/Tweeties/X](https://x.com/SamMSFT)
+Here's my [Bluesky](https://bsky.app/profile/sammsft.bsky.social)
